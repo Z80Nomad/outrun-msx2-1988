@@ -1,2 +1,94 @@
-# outrun-msx2-1988
-Out Run (1988) for MSX2, improved: smoother, less flicker, FM / SCC / PSG music. Patch only.
+# Out Run per MSX2, versione migliorata
+
+*(English below)*
+
+L'Out Run per MSX2 del 1988, con la sua grafica, ma più fluido. Progetto amatoriale e gratuito.
+
+![Out Run per MSX2](schermata.png)
+
+> **Qui trovi solo la patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
+
+## Cosa cambia
+
+- Velocità costante, circa 20 fotogrammi al secondo. Prima rallentava fino a circa 12 quando c'erano molti oggetti
+- La Ferrari non sfarfalla quasi più
+- Nuova schermata **SELECT TIME** dopo il titolo: EASY (4 secondi in più a tappa), NORMAL (tempi originali), HARD (10 secondi in meno a tappa)
+- Strada grigia nelle due tappe in cui si confondeva col resto
+- Tolto un lampo arancione fra una tappa e l'altra
+- Musica anche senza chip FM: il gioco cerca da solo l'FM, poi l'SCC, poi usa il PSG
+- Parte anche con le cartucce che espandono lo slot, dove l'originale finiva nel BASIC
+
+## Cosa serve
+
+- un MSX2, MSX2+ o turbo R con 128 KB di memoria video
+- una cartuccia flash con mapper ASCII8 o Konami SCC, oppure un emulatore
+- la musica migliore è quella FM (MSX-MUSIC interno o FM-PAC), poi quella SCC
+
+Provato su un Panasonic FS-A1GT e un Sony HB-F700P veri. In emulazione anche su FS-A1ST e FS-A1WSX.
+
+## Come si avvia
+
+1. Vai in [Releases](../../releases) e scarica `OutRun_MSX2_v1.0_patch.zip`
+2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 byte, CRC32 `69CF61FB`)
+3. Salva il risultato:
+
+| Patch | Per chi | Mapper | File | CRC32 |
+|---|---|---|---|---|
+| normale | quasi tutti | ASCII8 | `OUTR88.ROM` | `D9C12882` |
+| SCC cartridge | chi non ha l'FM e carica da una cartuccia con l'SCC dentro, come la MegaFlashROM SCC+ SD | Konami SCC | `OUTR88K.ROM` | `8E50D5D4` |
+
+Il gioco è identico. Con la musica SCC il tasto **P** passa al PSG e viceversa.
+
+Se lo provi su un altro MSX vero, scrivi in [Issues](../../issues) com'è andata.
+
+---
+
+## English
+
+The 1988 Out Run for MSX2, with its own graphics, but smoother. A free, non-commercial fan project.
+
+> **This page contains the patch only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+
+**What changes**
+
+- Steady speed, about 20 frames per second. It used to slow down to about 12 when there were many objects
+- The Ferrari hardly flickers any more
+- New **SELECT TIME** screen after the title: EASY (4 more seconds per stage), NORMAL (original time limits), HARD (10 fewer seconds per stage)
+- Grey road in the two stages where it blended in
+- An orange flash between stages is gone
+- Music even without an FM chip: the game looks for FM, then for an SCC, then uses the PSG
+- It also starts with cartridges that expand the slot, where the original dropped to BASIC
+
+**You need**
+
+- an MSX2, MSX2+ or turbo R with 128 KB of video memory
+- a flash cartridge with ASCII8 or Konami SCC mapper, or an emulator
+- the best music is FM (internal MSX-MUSIC or an FM-PAC), then SCC
+
+Tested on a real Panasonic FS-A1GT and a real Sony HB-F700P. On emulator also on the FS-A1ST and FS-A1WSX.
+
+**How to start**
+
+1. Go to [Releases](../../releases) and get `OutRun_MSX2_v1.0_patch.zip`
+2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 bytes, CRC32 `69CF61FB`)
+3. Save the result:
+
+| Patch | For | Mapper | File | CRC32 |
+|---|---|---|---|---|
+| standard | almost everyone | ASCII8 | `OUTR88.ROM` | `D9C12882` |
+| SCC cartridge | no FM, and loading from a cartridge with its own SCC, such as the MegaFlashROM SCC+ SD | Konami SCC | `OUTR88K.ROM` | `8E50D5D4` |
+
+The game is the same. With SCC music, the **P** key switches to PSG and back.
+
+If you try it on another real MSX, tell me how it went in [Issues](../../issues).
+
+---
+
+## Crediti / Credits
+
+- Gioco originale / original game: Out Run, Sega / Pony Canyon (1988)
+- Versione migliorata / improved version: Livio, con l'aiuto di Claude (AI) / with the help of Claude (AI)
+- Musica FM / FM music: "Enhanced SMS 3D BGM", ToughkidCST (2024)
+
+Out Run è un marchio di Sega. Progetto amatoriale, non affiliato a Sega.
+Out Run is a trademark of Sega. Fan project, not affiliated with Sega.
