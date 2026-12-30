@@ -43,7 +43,7 @@ Se lo provi su un altro MSX vero, scrivi in [Issues](../../issues) com'è andata
 
 ## Riuso
 
-Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benvenuto: basta citare il progetto e, se ti va, farcelo sapere in [Issues](../../issues). Questo vale solo per le nostre modifiche: il gioco originale resta di Sega e la musica FM è di ToughkidCST.
+Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benvenuto: basta citare il progetto e, se ti va, farcelo sapere in [Issues](../../issues). Il codice delle modifiche è [qui](https://github.com/Z80Nomad/outrun-msx/tree/main/sorgenti/outrun_1988). Questo vale solo per le nostre modifiche: il gioco originale resta di Sega e la musica FM è di ToughkidCST.
 
 ---
 
@@ -88,7 +88,7 @@ If you try it on another real MSX, tell me how it went in [Issues](../../issues)
 
 ## Reuse
 
-If you want to build on this, improve it or make something similar, you're welcome to: just credit the project and, if you like, let us know in [Issues](../../issues). This covers our changes only: the original game belongs to Sega and the FM music is by ToughkidCST.
+If you want to build on this, improve it or make something similar, you're welcome to: just credit the project and, if you like, let us know in [Issues](../../issues). The code of the changes is [here](https://github.com/Z80Nomad/outrun-msx/tree/main/sorgenti/outrun_1988). This covers our changes only: the original game belongs to Sega and the FM music is by ToughkidCST.
 
 ---
 
