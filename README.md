@@ -32,7 +32,7 @@ Provato su un Panasonic FS-A1GT e un Sony HB-F700P veri. In emulazione anche su 
 
 > **La ROM di partenza è cambiata.** Ora serve quella con le tre canzoni classiche: la versione MSX2 del 1988 con la patch *Enhanced SMS BGM* di ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, usata prima, ha altre canzoni e non va bene.
 
-1. Vai in [Releases](../../releases) e scarica `OutRun_MSX2_v1.1_patch.zip`
+1. Scarica [OutRun_MSX2_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx2-1988/raw/main/OutRun_MSX2_v1.1_patch.zip)
 2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
 3. Salva il risultato:
 
@@ -81,7 +81,7 @@ Tested on a real Panasonic FS-A1GT and a real Sony HB-F700P. On emulator also on
 
 > **The base ROM has changed.** You now need the one with the three classic songs: the 1988 MSX2 version with the *Enhanced SMS BGM* patch by ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, used before, has other songs and will not work.
 
-1. Go to [Releases](../../releases) and get `OutRun_MSX2_v1.1_patch.zip`
+1. Download [OutRun_MSX2_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx2-1988/raw/main/OutRun_MSX2_v1.1_patch.zip)
 2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
 3. Save the result:
 
