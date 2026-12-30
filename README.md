@@ -41,6 +41,10 @@ Il gioco è identico. Con la musica SCC il tasto **P** passa al PSG e viceversa.
 
 Se lo provi su un altro MSX vero, scrivi in [Issues](../../issues) com'è andata.
 
+## Riuso
+
+Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benvenuto: basta citare il progetto e, se ti va, farcelo sapere in [Issues](../../issues). Questo vale solo per le nostre modifiche: il gioco originale resta di Sega e la musica FM è di ToughkidCST.
+
 ---
 
 ## English
@@ -81,6 +85,10 @@ Tested on a real Panasonic FS-A1GT and a real Sony HB-F700P. On emulator also on
 The game is the same. With SCC music, the **P** key switches to PSG and back.
 
 If you try it on another real MSX, tell me how it went in [Issues](../../issues).
+
+## Reuse
+
+If you want to build on this, improve it or make something similar, you're welcome to: just credit the project and, if you like, let us know in [Issues](../../issues). This covers our changes only: the original game belongs to Sega and the FM music is by ToughkidCST.
 
 ---
 
