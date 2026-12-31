@@ -8,6 +8,8 @@ L'Out Run per MSX2 del 1988, con la sua grafica, ma più fluido. Progetto amator
 
 > **Qui trovi solo la patch.** La ROM del gioco e i BIOS non li posso includere, quindi serve la tua copia. Grazie per la comprensione!
 
+**Novità della v1.2:** senza FM né SCC, le tre canzoni della corsa hanno un nuovo arrangiamento per il **PSG**: accordi ad arpeggio, basso più presente, batteria più viva. La ROM ora è da 1 MB.
+
 **Novità della v1.1:** ora con le tre canzoni classiche, Magical Sound Shower, Passing Breeze e Splash Wave.
 
 ## Cosa cambia
@@ -32,14 +34,14 @@ Provato su un Panasonic FS-A1GT e un Sony HB-F700P veri. In emulazione anche su 
 
 > **La ROM di partenza è cambiata.** Ora serve quella con le tre canzoni classiche: la versione MSX2 del 1988 con la patch *Enhanced SMS BGM* di ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, usata prima, ha altre canzoni e non va bene.
 
-1. Scarica [OutRun_MSX2_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx2-1988/raw/main/OutRun_MSX2_v1.1_patch.zip)
+1. Scarica [OutRun_MSX2_v1.2_patch.zip](https://github.com/Z80Nomad/outrun-msx2-1988/raw/main/OutRun_MSX2_v1.2_patch.zip)
 2. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
 3. Salva il risultato:
 
 | Patch | Per chi | Mapper | File | CRC32 |
 |---|---|---|---|---|
-| normale | quasi tutti | ASCII8 | `OUTR88.ROM` | `DC2E42D4` |
-| SCC cartridge | chi non ha l'FM e carica da una cartuccia con l'SCC dentro, come la MegaFlashROM SCC+ SD | Konami SCC | `OUTR88K.ROM` | `33A554A2` |
+| normale | quasi tutti | ASCII8 | `OUTR88.ROM` | `B355F135` |
+| SCC cartridge | chi non ha l'FM e carica da una cartuccia con l'SCC dentro, come la MegaFlashROM SCC+ SD | Konami SCC | `OUTR88K.ROM` | `2C1BBFBF` |
 
 Il gioco è identico. Con la musica SCC il tasto **P** passa al PSG e viceversa.
 
@@ -56,6 +58,8 @@ Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benven
 The 1988 Out Run for MSX2, with its own graphics, but smoother. A free, non-commercial fan project.
 
 > **This page contains the patch only.** I can't include the game ROM or the BIOS files, so you will need your own copy. Thanks for understanding!
+
+**New in v1.2:** without FM or SCC, the three songs of the race have a new **PSG** arrangement: arpeggiated chords, a stronger bass, livelier drums. The ROM is now 1 MB.
 
 **New in v1.1:** now with the three classic songs, Magical Sound Shower, Passing Breeze and Splash Wave.
 
@@ -81,14 +85,14 @@ Tested on a real Panasonic FS-A1GT and a real Sony HB-F700P. On emulator also on
 
 > **The base ROM has changed.** You now need the one with the three classic songs: the 1988 MSX2 version with the *Enhanced SMS BGM* patch by ToughkidCST (`OutRun_SMSBGMEnhanced_20240919.ips`). *Enhanced SMS 3D BGM*, used before, has other songs and will not work.
 
-1. Download [OutRun_MSX2_v1.1_patch.zip](https://github.com/Z80Nomad/outrun-msx2-1988/raw/main/OutRun_MSX2_v1.1_patch.zip)
+1. Download [OutRun_MSX2_v1.2_patch.zip](https://github.com/Z80Nomad/outrun-msx2-1988/raw/main/OutRun_MSX2_v1.2_patch.zip)
 2. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
 3. Save the result:
 
 | Patch | For | Mapper | File | CRC32 |
 |---|---|---|---|---|
-| standard | almost everyone | ASCII8 | `OUTR88.ROM` | `DC2E42D4` |
-| SCC cartridge | no FM, and loading from a cartridge with its own SCC, such as the MegaFlashROM SCC+ SD | Konami SCC | `OUTR88K.ROM` | `33A554A2` |
+| standard | almost everyone | ASCII8 | `OUTR88.ROM` | `B355F135` |
+| SCC cartridge | no FM, and loading from a cartridge with its own SCC, such as the MegaFlashROM SCC+ SD | Konami SCC | `OUTR88K.ROM` | `2C1BBFBF` |
 
 The game is the same. With SCC music, the **P** key switches to PSG and back.
 
