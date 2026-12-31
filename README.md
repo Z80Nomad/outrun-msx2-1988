@@ -6,7 +6,7 @@ L'Out Run per MSX2 del 1988, con la sua grafica, ma più fluido. Progetto amator
 
 ![Out Run per MSX2](schermata.png)
 
-> **Qui trovi solo la patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
+> **Qui trovi solo la patch.** La ROM del gioco e i BIOS non li posso includere, quindi serve la tua copia. Grazie per la comprensione!
 
 **Novità della v1.1:** ora con le tre canzoni classiche, Magical Sound Shower, Passing Breeze e Splash Wave.
 
@@ -55,7 +55,7 @@ Se vuoi partire da qui per migliorarlo o farne qualcosa di simile, sei il benven
 
 The 1988 Out Run for MSX2, with its own graphics, but smoother. A free, non-commercial fan project.
 
-> **This page contains the patch only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+> **This page contains the patch only.** I can't include the game ROM or the BIOS files, so you will need your own copy. Thanks for understanding!
 
 **New in v1.1:** now with the three classic songs, Magical Sound Shower, Passing Breeze and Splash Wave.
 
